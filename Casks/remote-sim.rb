@@ -1,6 +1,6 @@
 cask "remote-sim" do
-  version "2.1.0"
-  sha256 "6a89c6f73eda517ca768578ddf4c478486eb17f0fdc85f0c71130e43cf064003"
+  version "2.2.0"
+  sha256 "34d0fa4a0ef1da0110c07277f308b504646a6b09b1de62ca58781d485dc1e865"
 
   url "https://github.com/kmatsushita1012/RemoteSim/releases/download/v#{version}/RemoteSim-#{version}.dmg"
   name "RemoteSim"
